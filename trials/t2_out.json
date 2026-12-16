@@ -1,0 +1,495 @@
+{
+ "draco": "2.0.1",
+ "python": "3.11",
+ "cases": [
+  {
+   "file": "demo-sales.csv",
+   "fields": [
+    "month",
+    "revenue"
+   ],
+   "aggregate": null,
+   "ms": 179,
+   "top": [
+    {
+     "cost": 12,
+     "mark": "point",
+     "enc": [
+      [
+       "x",
+       "month",
+       null
+      ],
+      [
+       "y",
+       "revenue",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 13,
+     "mark": "point",
+     "enc": [
+      [
+       "y",
+       "month",
+       null
+      ],
+      [
+       "x",
+       "revenue",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sales.csv",
+   "fields": [
+    "month",
+    "revenue"
+   ],
+   "aggregate": "sum",
+   "ms": 187,
+   "top": [
+    {
+     "cost": 18,
+     "mark": "bar",
+     "enc": [
+      [
+       "x",
+       "month",
+       null
+      ],
+      [
+       "y",
+       "revenue",
+       "sum"
+      ]
+     ]
+    },
+    {
+     "cost": 18,
+     "mark": "bar",
+     "enc": [
+      [
+       "y",
+       "month",
+       null
+      ],
+      [
+       "x",
+       "revenue",
+       "sum"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sales.csv",
+   "fields": [
+    "region",
+    "revenue"
+   ],
+   "aggregate": null,
+   "ms": 225,
+   "top": [
+    {
+     "cost": 14,
+     "mark": "tick",
+     "enc": [
+      [
+       "y",
+       "region",
+       null
+      ],
+      [
+       "x",
+       "revenue",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 15,
+     "mark": "tick",
+     "enc": [
+      [
+       "x",
+       "region",
+       null
+      ],
+      [
+       "y",
+       "revenue",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 16,
+     "mark": "bar",
+     "enc": [
+      [
+       "y",
+       "region",
+       null
+      ],
+      [
+       "x",
+       "revenue",
+       "mean"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sales.csv",
+   "fields": [
+    "region",
+    "revenue"
+   ],
+   "aggregate": "sum",
+   "ms": 184,
+   "top": [
+    {
+     "cost": 17,
+     "mark": "bar",
+     "enc": [
+      [
+       "y",
+       "region",
+       null
+      ],
+      [
+       "x",
+       "revenue",
+       "sum"
+      ]
+     ]
+    },
+    {
+     "cost": 18,
+     "mark": "bar",
+     "enc": [
+      [
+       "x",
+       "region",
+       null
+      ],
+      [
+       "y",
+       "revenue",
+       "sum"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sprint.csv",
+   "fields": [
+    "sprint",
+    "done"
+   ],
+   "aggregate": null,
+   "ms": 217,
+   "top": [
+    {
+     "cost": 16,
+     "mark": "tick",
+     "enc": [
+      [
+       "y",
+       "sprint",
+       null
+      ],
+      [
+       "x",
+       "done",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 17,
+     "mark": "tick",
+     "enc": [
+      [
+       "x",
+       "sprint",
+       null
+      ],
+      [
+       "y",
+       "done",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sprint.csv",
+   "fields": [
+    "sprint",
+    "done"
+   ],
+   "aggregate": "sum",
+   "ms": 208,
+   "top": [
+    {
+     "cost": 22,
+     "mark": "point",
+     "enc": [
+      [
+       "x",
+       "sprint",
+       null
+      ],
+      [
+       "y",
+       "done",
+       "sum"
+      ],
+      [
+       "size",
+       null,
+       "count"
+      ]
+     ]
+    },
+    {
+     "cost": 22,
+     "mark": "bar",
+     "enc": [
+      [
+       "y",
+       "sprint",
+       null
+      ],
+      [
+       "x",
+       "done",
+       "sum"
+      ]
+     ]
+    },
+    {
+     "cost": 22,
+     "mark": "point",
+     "enc": [
+      [
+       "y",
+       "sprint",
+       null
+      ],
+      [
+       "x",
+       "done",
+       "sum"
+      ],
+      [
+       "size",
+       null,
+       "count"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-sprint.csv",
+   "fields": [
+    "planned",
+    "done"
+   ],
+   "aggregate": null,
+   "ms": 155,
+   "top": [
+    {
+     "cost": 16,
+     "mark": "tick",
+     "enc": [
+      [
+       "x",
+       "planned",
+       null
+      ],
+      [
+       "y",
+       "done",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 16,
+     "mark": "point",
+     "enc": [
+      [
+       "y",
+       "planned",
+       null
+      ],
+      [
+       "x",
+       "done",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 16,
+     "mark": "tick",
+     "enc": [
+      [
+       "y",
+       "planned",
+       null
+      ],
+      [
+       "x",
+       "done",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-hmi-usability.csv",
+   "fields": [
+    "task",
+    "completion"
+   ],
+   "aggregate": null,
+   "ms": 196,
+   "top": [
+    {
+     "cost": 14,
+     "mark": "tick",
+     "enc": [
+      [
+       "y",
+       "task",
+       null
+      ],
+      [
+       "x",
+       "completion",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 15,
+     "mark": "tick",
+     "enc": [
+      [
+       "x",
+       "task",
+       null
+      ],
+      [
+       "y",
+       "completion",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-hmi-usability.csv",
+   "fields": [
+    "task",
+    "completion"
+   ],
+   "aggregate": "mean",
+   "ms": 183,
+   "top": [
+    {
+     "cost": 16,
+     "mark": "bar",
+     "enc": [
+      [
+       "y",
+       "task",
+       null
+      ],
+      [
+       "x",
+       "completion",
+       "mean"
+      ]
+     ]
+    },
+    {
+     "cost": 17,
+     "mark": "bar",
+     "enc": [
+      [
+       "x",
+       "task",
+       null
+      ],
+      [
+       "y",
+       "completion",
+       "mean"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "demo-hmi-usability.csv",
+   "fields": [
+    "completion",
+    "seconds"
+   ],
+   "aggregate": null,
+   "ms": 147,
+   "top": [
+    {
+     "cost": 12,
+     "mark": "point",
+     "enc": [
+      [
+       "y",
+       "completion",
+       null
+      ],
+      [
+       "x",
+       "seconds",
+       null
+      ]
+     ]
+    },
+    {
+     "cost": 12,
+     "mark": "point",
+     "enc": [
+      [
+       "x",
+       "completion",
+       null
+      ],
+      [
+       "y",
+       "seconds",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "total_s": 1.9
+}

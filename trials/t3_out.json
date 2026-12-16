@@ -1,0 +1,138 @@
+{
+ "papaparse": "5.x",
+ "cases": [
+  {
+   "case": "BOM+中文表头",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "区域": "华东",
+    "销售额": "120"
+   }
+  },
+  {
+   "case": "引号内逗号",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "名称": "座舱, 配件",
+    "金额": "1,234"
+   }
+  },
+  {
+   "case": "引号转义",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 1,
+   "engine_rows": 1,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "说明": "他说\"好\"",
+    "值": "1"
+   }
+  },
+  {
+   "case": "分号分隔",
+   "papa_delim": "\";\"",
+   "engine_delim": "\";\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "区域": "华东",
+    "金额": "12.5"
+   },
+   "numAgree": {
+    "papa_raw": "12,5",
+    "engine": "12.5"
+   }
+  },
+  {
+   "case": "Tab 分隔",
+   "papa_delim": "\"\\t\"",
+   "engine_delim": "\"\\t\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "区域": "华东",
+    "金额": "12"
+   }
+  },
+  {
+   "case": "CRLF 与空行",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "a": "1",
+    "b": "2"
+   }
+  },
+  {
+   "case": "引号内换行",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 1,
+   "engine_rows": 1,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "标题": "汇报",
+    "备注": "第一行\n第二行"
+   }
+  },
+  {
+   "case": "缺字段",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 2,
+   "engine_rows": 2,
+   "papa_errors": 1,
+   "same": true,
+   "engine_first": {
+    "a": "1",
+    "b": "2",
+    "c": ""
+   }
+  },
+  {
+   "case": "末尾无换行",
+   "papa_delim": "\",\"",
+   "engine_delim": "\",\"",
+   "papa_rows": 1,
+   "engine_rows": 1,
+   "papa_errors": 0,
+   "same": true,
+   "engine_first": {
+    "x": "1",
+    "y": "2"
+   }
+  }
+ ],
+ "same": 9,
+ "total": 9,
+ "toNum": {
+  "1,234": 1234,
+  "12.5%": 0.125,
+  "¥3,000": 3000,
+  "(200)": -200,
+  "—": null,
+  "1.2e3": 1200,
+  "12,5": 125
+ }
+}

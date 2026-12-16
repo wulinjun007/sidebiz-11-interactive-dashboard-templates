@@ -1,0 +1,146 @@
+{
+ "retrieved_shanghai": "2026-12-17 05:10–05:14",
+ "method": "searchRepositories repo: + listCommits",
+ "repos": [
+  {
+   "name": "apache/echarts",
+   "sha7": "51b1f21",
+   "commit_date_shanghai": "2026-12-16",
+   "stars": 67965,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "mholt/PapaParse",
+   "sha7": "86676d1",
+   "commit_date_shanghai": "2026-12-14",
+   "stars": 13616,
+   "license": "MIT"
+  },
+  {
+   "name": "cmudig/draco2",
+   "sha7": "a4eea7e",
+   "commit_date_shanghai": "2026-12-15",
+   "stars": 119,
+   "license": "MIT"
+  },
+  {
+   "name": "vega/vega-lite",
+   "sha7": "3b5f5d4",
+   "commit_date_shanghai": "2026-12-08",
+   "stars": 5586,
+   "license": "BSD-3-Clause"
+  },
+  {
+   "name": "hakimel/reveal.js",
+   "sha7": "e240e17",
+   "commit_date_shanghai": "2026-10-01",
+   "stars": 72778,
+   "license": "MIT"
+  },
+  {
+   "name": "antvis/AVA",
+   "sha7": "a1e869c",
+   "commit_date_shanghai": "2026-12-16",
+   "stars": 1739,
+   "license": "MIT"
+  },
+  {
+   "name": "observablehq/plot",
+   "sha7": "fddb8ce",
+   "commit_date_shanghai": "2026-12-13",
+   "stars": 5463,
+   "license": "ISC"
+  },
+  {
+   "name": "evidence-dev/evidence",
+   "sha7": "4b09add",
+   "commit_date_shanghai": "2026-12-16",
+   "stars": 7197,
+   "license": "MIT"
+  },
+  {
+   "name": "rawgraphs/rawgraphs-app",
+   "sha7": "48c3b2e",
+   "commit_date_shanghai": "2026-10-08",
+   "stars": 9068,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "Kanaries/graphic-walker",
+   "sha7": "d1b0386",
+   "commit_date_shanghai": "2026-12-03",
+   "stars": 3517,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "duckdb/duckdb-wasm",
+   "sha7": "d30fb3a",
+   "commit_date_shanghai": "2026-12-14",
+   "stars": 2183,
+   "license": "MIT"
+  },
+  {
+   "name": "chartjs/Chart.js",
+   "sha7": "027cc91",
+   "commit_date_shanghai": "2026-12-07",
+   "stars": 67867,
+   "license": "MIT"
+  },
+  {
+   "name": "d3/d3",
+   "sha7": "0462844",
+   "commit_date_shanghai": "2026-12-12",
+   "stars": 114145,
+   "license": "ISC"
+  },
+  {
+   "name": "apache/superset",
+   "sha7": "f9b6924",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 75978,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "plotly/dash",
+   "sha7": "23a7e0f",
+   "commit_date_shanghai": "2026-12-15",
+   "stars": 24543,
+   "license": "MIT"
+  },
+  {
+   "name": "streamlit/streamlit",
+   "sha7": "980860a",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 46799,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "microsoft/lida",
+   "sha7": "d892e20",
+   "commit_date_shanghai": "2024-03-03",
+   "stars": 3298,
+   "license": "MIT"
+  },
+  {
+   "name": "DataV-Team/DataV",
+   "sha7": "417ade7",
+   "commit_date_shanghai": "2023-07-06",
+   "stars": 9711,
+   "license": "MIT"
+  },
+  {
+   "name": "metabase/metabase",
+   "sha7": "b6c7ab9",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 50973,
+   "license": "AGPL-3.0 + 商业许可（enterprise 目录）"
+  },
+  {
+   "name": "grafana/grafana",
+   "sha7": "69057c3",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 78572,
+   "license": "AGPL-3.0"
+  }
+ ]
+}

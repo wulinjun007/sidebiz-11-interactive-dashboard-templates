@@ -1,0 +1,30 @@
+{
+ "ava": "4.0.7",
+ "steps": [
+  {
+   "name": "source csv-file",
+   "ok": true,
+   "ms": 140,
+   "result": "loaded"
+  },
+  {
+   "name": "schema",
+   "ok": true,
+   "ms": 38,
+   "result": "{\"models\":[{\"name\":\"data\",\"tableReference\":{\"catalog\":\"memory\",\"schema\":\"main\",\"table\":\"data\"},\"columns\":[{\"name\":\"月份\",\"type\":\"VARCHAR\",\"notNull\":false},{\"name\":\"区域\",\"type\":\"VARCHAR\",\"notNull\":false},{\"name\":\"品类\",\"type\":\"VARCHAR\",\"notNull\":false},{\"name\":\"销售额（万元）\",\"type\":\"DOUBLE\",\"notNull\":false},{\""
+  },
+  {
+   "name": "profile",
+   "ok": true,
+   "ms": 63,
+   "result": "{\"models\":[{\"name\":\"data\",\"metrics\":{\"row_count\":144},\"columns\":[{\"name\":\"月份\",\"metrics\":{\"null_count\":0,\"distinct_count\":12,\"top_values\":[{\"value\":\"2026-01\",\"count\":12},{\"value\":\"2026-02\",\"count\":12},{\"value\":\"2026-03\",\"count\":12}]},\"properties\":{\"logicalType\":\"string\"}},{\"name\":\"区域\",\"metrics\":{\"nul"
+  },
+  {
+   "name": "recommend（需模型）",
+   "ok": false,
+   "ms": 26,
+   "error": "Cannot connect to API: bad port"
+  }
+ ],
+ "total_ms": 266
+}

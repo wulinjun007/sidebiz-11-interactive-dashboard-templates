@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="正常执行/模型超时/人工退回 三分支总图" class="branch-svg" font-family="PingFang SC,Noto Sans SC,sans-serif">
+<rect width="960" height="340" fill="#16233f"/>
+<line class="e n t r" data-a="in" data-b="parse" x1="140" y1="170" x2="170" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e n t r" data-a="parse" data-b="gen" x1="290" y1="170" x2="320" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e n r" data-a="gen" data-b="val" x1="440" y1="170" x2="500" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e n t r" data-a="val" data-b="gate" x1="620" y1="170" x2="660" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e n t r" data-a="gate" data-b="out" x1="780" y1="170" x2="820" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e t" data-a="gen" data-b="local" x1="380" y1="150" x2="380" y2="80" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e t" data-a="local" data-b="val" x1="440" y1="60" x2="500" y2="170" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e r" data-a="gate" data-b="regen" x1="720" y1="190" x2="560" y2="270" stroke="#3c5583" stroke-width="2.5"/>
+<line class="e r" data-a="regen" data-b="val" x1="560" y1="270" x2="560" y2="190" stroke="#3c5583" stroke-width="2.5"/>
+<g class="nd" data-n="in"><rect x="20" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="80" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">CSV 输入</text>
+<text x="80" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">粘贴·上传</text>
+</g>
+<g class="nd" data-n="parse"><rect x="170" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="230" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">解析</text>
+<text x="230" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">识别列类型</text>
+</g>
+<g class="nd" data-n="gen"><rect x="320" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="380" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">remote LLM</text>
+<text x="380" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">讲述文案草稿</text>
+</g>
+<g class="nd" data-n="val"><rect x="500" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="560" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">硬约束</text>
+<text x="560" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">图表校验</text>
+</g>
+<g class="nd" data-n="gate"><rect x="660" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="720" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">interrupt</text>
+<text x="720" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">人工确认</text>
+</g>
+<g class="nd" data-n="out"><rect x="820" y="150" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="880" y="167" text-anchor="middle" font-size="12" fill="#efe6cf">导出</text>
+<text x="880" y="182" text-anchor="middle" font-size="12" fill="#efe6cf">单文件 HTML</text>
+</g>
+<g class="nd" data-n="local"><rect x="320" y="40" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="380" y="57" text-anchor="middle" font-size="12" fill="#efe6cf">fallback</text>
+<text x="380" y="72" text-anchor="middle" font-size="12" fill="#efe6cf">本地事实句</text>
+</g>
+<g class="nd" data-n="regen"><rect x="500" y="270" width="120" height="40" rx="5" fill="#1d2d50" stroke="#3c5583" stroke-width="1.6"/>
+<text x="560" y="287" text-anchor="middle" font-size="12" fill="#efe6cf">只重做</text>
+<text x="560" y="302" text-anchor="middle" font-size="12" fill="#efe6cf">被退回的一张图</text>
+</g>
+<text x="20" y="325" font-size="12" fill="#a9b6cf">米白＝正常 · 红＝模型超时 · 虚线＝人工退回 ｜ 解析、推荐、渲染为本机实测（t1–t6）；文案模型为可选步骤，本站默认走本地事实句</text></svg>

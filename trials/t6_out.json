@@ -1,0 +1,33 @@
+{
+ "engine_bytes": 23958,
+ "runs": [
+  {
+   "rows": 144,
+   "csv_kb": 4,
+   "build_ms": 4.1,
+   "render4_ms": 19.3,
+   "svg_kb": 31.6
+  },
+  {
+   "rows": 1000,
+   "csv_kb": 26,
+   "build_ms": 6.8,
+   "render4_ms": 6.2,
+   "svg_kb": 145.7
+  },
+  {
+   "rows": 10000,
+   "csv_kb": 262,
+   "build_ms": 46.7,
+   "render4_ms": 41.1,
+   "svg_kb": 1344.7
+  },
+  {
+   "rows": 100000,
+   "csv_kb": 2618,
+   "build_ms": 526.9,
+   "render4_ms": 492.2,
+   "svg_kb": 13334.5
+  }
+ ]
+}

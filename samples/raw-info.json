@@ -1,0 +1,250 @@
+{
+ "retrieved": "2026-12-16T21:12:43.086Z",
+ "out": [
+  {
+   "repo": "apache/echarts",
+   "name": "apache/echarts",
+   "stars": 67965,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+   "sha": "51b1f214ab522b2737f2833b43a55b42fa219dc2",
+   "date": "2026-12-15T19:12:25Z"
+  },
+  {
+   "repo": "antvis/AVA",
+   "name": "antvis/AVA",
+   "stars": 1739,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "👾 AI-native Visual Analytics framework build for agents.",
+   "sha": "a1e869c11feaad5642ce5c3ebb5ccea70e616e05",
+   "date": "2026-12-16T09:28:35Z"
+  },
+  {
+   "repo": "mholt/PapaParse",
+   "name": "mholt/PapaParse",
+   "stars": 13616,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Fast and powerful CSV (delimited text) parser that gracefully handles large files and malformed inpu",
+   "sha": "86676d17883ea5a9d21142449be1a987f22ef80e",
+   "date": "2026-12-14T10:41:07Z"
+  },
+  {
+   "repo": "vega/vega-lite",
+   "name": "vega/vega-lite",
+   "stars": 5586,
+   "lic": "BSD-3-Clause",
+   "archived": "false",
+   "desc": "A concise grammar of interactive graphics, built on Vega.",
+   "sha": "3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc",
+   "date": "2026-12-08T04:03:15Z"
+  },
+  {
+   "repo": "observablehq/plot",
+   "name": "observablehq/plot",
+   "stars": 5463,
+   "lic": "ISC",
+   "archived": "false",
+   "desc": "A concise API for exploratory data visualization implementing a layered grammar of graphics",
+   "sha": "fddb8ce10b4a7dc459038321178d02ffa53dc2e8",
+   "date": "2026-12-12T21:06:25Z"
+  },
+  {
+   "repo": "chartjs/Chart.js",
+   "name": "chartjs/Chart.js",
+   "stars": 67867,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Simple HTML5 Charts using the <canvas> tag",
+   "sha": "027cc91d6ef936d545bb4eb630aecf298240c02a",
+   "date": "2026-12-06T18:04:11Z"
+  },
+  {
+   "repo": "d3/d3",
+   "name": "d3/d3",
+   "stars": 114145,
+   "lic": "ISC",
+   "archived": "false",
+   "desc": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
+   "sha": "04628441044a8259892ea722146872eb7c58a41e",
+   "date": "2026-12-12T15:56:37Z"
+  },
+  {
+   "repo": "apache/superset",
+   "name": "apache/superset",
+   "stars": 75978,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+   "sha": "f9b69249057ad080de07758d009fda9e2c7edf89",
+   "date": "2026-12-16T20:51:25Z"
+  },
+  {
+   "repo": "metabase/metabase",
+   "name": "metabase/metabase",
+   "stars": 50973,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone wor",
+   "sha": "b6c7ab9a28cd076348f9908a25f6e719395c71e9",
+   "date": "2026-12-16T21:08:25Z"
+  },
+  {
+   "repo": "evidence-dev/evidence",
+   "name": "evidence-dev/evidence",
+   "stars": 7197,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
+   "sha": "4b09add93cb68c2422f38d75b39dd687c656ff6b",
+   "date": "2026-12-16T00:25:09Z"
+  },
+  {
+   "repo": "grafana/grafana",
+   "name": "grafana/grafana",
+   "stars": 78572,
+   "lic": "AGPL-3.0",
+   "archived": "false",
+   "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and ",
+   "sha": "69057c37d1ec91c034a8cfcd95bf9e048bac0402",
+   "date": "2026-12-16T21:06:30Z"
+  },
+  {
+   "repo": "streamlit/streamlit",
+   "name": "streamlit/streamlit",
+   "stars": 46799,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Streamlit — The agent-native framework for data apps and dashboards.",
+   "sha": "980860a8ce5e89eeaeb7e5922f601b03bb3c5c7a",
+   "date": "2026-12-16T20:01:27Z"
+  },
+  {
+   "repo": "plotly/dash",
+   "name": "plotly/dash",
+   "stars": 24543,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Data Apps & Dashboards for Python. No JavaScript Required.",
+   "sha": "23a7e0f9dc2a5a5103365113fc2ae997cbf7d8e1",
+   "date": "2026-12-15T14:52:08Z"
+  },
+  {
+   "repo": "rawgraphs/rawgraphs-app",
+   "name": "rawgraphs/rawgraphs-app",
+   "stars": 9068,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "A web interface to create custom vector-based visualizations on top of RAWGraphs core",
+   "sha": "48c3b2ee9ff412721a2c99c7bed38e734b3fa534",
+   "date": "2026-10-08T14:07:11Z"
+  },
+  {
+   "repo": "microsoft/lida",
+   "name": "microsoft/lida",
+   "stars": 3298,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Automatic Generation of Visualizations and Infographics using Large Language Models",
+   "sha": "d892e20be0cf8263644f2575f097ccecebebf812",
+   "date": "2024-03-03T04:11:22Z"
+  },
+  {
+   "repo": "Kanaries/graphic-walker",
+   "name": "Kanaries/graphic-walker",
+   "stars": 3517,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "An open source alternative to Tableau. Embeddable visual analytic",
+   "sha": "d1b03860e863681c22b7f65dab887d7b8393ac4a",
+   "date": "2026-12-02T21:15:34Z"
+  },
+  {
+   "repo": "hakimel/reveal.js",
+   "name": "hakimel/reveal.js",
+   "stars": 72778,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "The HTML Presentation Framework",
+   "sha": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
+   "date": "2026-09-30T19:38:07Z"
+  },
+  {
+   "repo": "DataV-Team/DataV",
+   "name": "DataV-Team/DataV",
+   "stars": 9711,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Vue数据可视化组件库（类似阿里DataV，大屏数据展示），提供SVG的边框及装饰、图表、水位图、飞线图等组件，简单易用，长期更新(React版已发布)",
+   "sha": "417ade755ceba9a30031e6d5fddac5e6bcbcd44a",
+   "date": "2023-07-06T09:26:07Z"
+  },
+  {
+   "repo": "duckdb/duckdb-wasm",
+   "name": "duckdb/duckdb-wasm",
+   "stars": 2183,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "WebAssembly version of DuckDB",
+   "sha": "d30fb3ae0e99ccbb86d4da22876110580a44d10d",
+   "date": "2026-12-14T13:00:17Z"
+  },
+  {
+   "repo": "finos/perspective",
+   "sha": "8febf7559ff7835656fac933056e48b1ebba8ca4",
+   "date": "2026-12-16T12:46:25Z"
+  },
+  {
+   "repo": "antvis/G2",
+   "name": "antvis/G2",
+   "stars": 12691,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "📊 The concise and progressive visualization grammar.",
+   "sha": "468f8f560768240c6615432b647a089ed197dfda",
+   "date": "2026-12-14T15:15:26Z"
+  },
+  {
+   "repo": "cmudig/draco2",
+   "name": "cmudig/draco2",
+   "stars": 119,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "🐉 Modular version of Draco visualization recommendation engine",
+   "sha": "a4eea7e9a116503415ba7c118e0baffec481f807",
+   "date": "2026-12-15T07:32:32Z"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "name": "lightdash/lightdash",
+   "stars": 6297,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "Agentic BI. Analytics at the speed of code ⚡️",
+   "sha": "9aa6abcb2972cc00f21cc0bd9209a80723a0b5a1",
+   "date": "2026-12-09T17:57:23Z"
+  },
+  {
+   "repo": "vega/voyager",
+   "name": "vega/voyager",
+   "stars": 1497,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "Visualization Tool for Data Exploration",
+   "sha": "25da4e265db5fd37ffb6e652ac394f1c9a387a38",
+   "date": "2022-10-06T11:28:35Z"
+  },
+  {
+   "repo": "uwdata/mosaic",
+   "name": "uwdata/mosaic",
+   "stars": 1424,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "An extensible framework for linking databases and interactive views.",
+   "sha": "aab48e462df89859aece36f72ae208550808d5ba",
+   "date": "2026-12-15T23:24:31Z"
+  }
+ ]
+}

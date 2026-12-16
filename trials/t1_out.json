@@ -1,0 +1,25 @@
+{
+ "echarts": "5.6.0",
+ "charts": [
+  {
+   "name": "t1-line",
+   "ms": 49.1,
+   "bytes": 15238,
+   "hasTitle": false
+  },
+  {
+   "name": "t1-bar-region",
+   "ms": 10.6,
+   "bytes": 4493,
+   "hasTitle": false
+  },
+  {
+   "name": "t1-drill-east",
+   "ms": 13.1,
+   "bytes": 9039,
+   "hasTitle": false
+  }
+ ],
+ "echarts_min_bytes": 1034102,
+ "total_ms": 74.2
+}

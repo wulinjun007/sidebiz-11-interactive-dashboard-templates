@@ -1,0 +1,17 @@
+{
+ "vegalite": "6.5.0",
+ "vega": "6.4.3",
+ "rows": 15,
+ "compile_ms": 33.6,
+ "render_ms": 24.6,
+ "svg_bytes": 14186,
+ "signals": [
+  "unit",
+  "mode______legend",
+  "mode",
+  "mode_tuple",
+  "mode_tuple_fields",
+  "mode_toggle"
+ ],
+ "total_ms": 90
+}
